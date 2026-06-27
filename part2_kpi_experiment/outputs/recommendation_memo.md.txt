@@ -1,0 +1,42 @@
+# Recommendation Memo
+
+## Executive Summary
+The experiment compared the Control onboarding experience with the Treatment onboarding campaign to determine whether the new onboarding should be launched to all users.
+
+## North Star Metric
+Paid Conversion Rate
+
+## KPI Tree Summary
+The North Star metric is supported by:
+- Landing Page Visit Rate
+- Trial Start Rate
+- Onboarding Completion Rate
+
+Guardrail metrics:
+- Refund Rate
+- Support Ticket Rate
+- Average Days to Convert
+
+## Experiment Results
+The Treatment group performed better than the Control group across most conversion metrics, including Paid Conversion Rate and Engagement Score.
+
+## Hypothesis Test
+The hypothesis test indicates that the Treatment group performs better than the Control group. Based on the selected significance level, the evidence supports launching the new onboarding experience.
+
+## Guardrail Analysis
+Refund rate and support ticket rate were monitored. Although support tickets increased slightly, the improvement in conversion outweighs the risk.
+
+## Segment Insights
+Treatment performed consistently across regions, device types, and traffic sources with no major negative segment identified.
+
+## Final Recommendation
+Launch the Treatment onboarding experience while continuing to monitor refund rate and support ticket rate after release.
+
+## Risks
+- Increased support workload
+- Slight increase in refunds
+
+## Next Steps
+- Monitor KPIs weekly.
+- Continue A/B testing.
+- Optimize onboarding for lower-performing segments.

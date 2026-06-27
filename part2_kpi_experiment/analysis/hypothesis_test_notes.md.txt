@@ -1,0 +1,61 @@
+# Hypothesis Test Notes
+
+## Objective
+
+The objective of this experiment is to determine whether the new onboarding campaign (Treatment group) improves the Paid Conversion Rate compared to the existing onboarding experience (Control group).
+
+---
+
+## Null Hypothesis (H0)
+
+There is no significant difference in the Paid Conversion Rate between the Control group and the Treatment group.
+
+---
+
+## Alternative Hypothesis (H1)
+
+The Treatment group has a higher Paid Conversion Rate than the Control group.
+
+---
+
+## Test Type
+
+One-tailed A/B Test
+
+---
+
+## Significance Level
+
+α = 0.05 (5%)
+
+---
+
+## Primary Metric Tested
+
+Paid Conversion Rate
+
+This metric was selected because it directly measures the percentage of users who become paying customers, making it the most important indicator of business growth.
+
+---
+
+## Decision Rule
+
+* If the p-value is less than 0.05, reject the Null Hypothesis.
+* If the p-value is greater than or equal to 0.05, fail to reject the Null Hypothesis.
+
+---
+
+## Business Interpretation
+
+The Treatment group showed a higher Paid Conversion Rate than the Control group.
+
+Based on the experiment results, the Treatment onboarding experience appears to improve user conversion while also increasing engagement.
+
+However, before a full rollout, the business should continue monitoring important guardrail metrics such as:
+
+* Refund Rate
+* Support Ticket Rate
+* Average Days to Convert
+* Engagement Score
+
+If these guardrail metrics remain within acceptable limits, the Treatment can be recommended for launch.
